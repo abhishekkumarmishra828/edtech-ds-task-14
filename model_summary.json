@@ -1,0 +1,85 @@
+{
+  "dataset_rows": 144,
+  "date_range": [
+    "1949-01",
+    "1960-12"
+  ],
+  "forecast_periods": 12,
+  "forecast_method": "SARIMA-style seasonal drift fallback",
+  "original_stationarity": {
+    "adf_t_statistic": -1.7480928476954314,
+    "reference_1_percent": -3.45,
+    "reference_5_percent": -2.87,
+    "reference_10_percent": -2.57,
+    "conclusion": "Non-stationary"
+  },
+  "seasonal_difference_stationarity": {
+    "adf_t_statistic": -4.424249018291036,
+    "reference_1_percent": -3.45,
+    "reference_5_percent": -2.87,
+    "reference_10_percent": -2.57,
+    "conclusion": "Stationary"
+  },
+  "forecast_preview": [
+    {
+      "month": "1961-01-01 00:00:00",
+      "forecast_passengers": 451.0,
+      "method": "SARIMA-style seasonal drift fallback"
+    },
+    {
+      "month": "1961-02-01 00:00:00",
+      "forecast_passengers": 421.0,
+      "method": "SARIMA-style seasonal drift fallback"
+    },
+    {
+      "month": "1961-03-01 00:00:00",
+      "forecast_passengers": 440.0,
+      "method": "SARIMA-style seasonal drift fallback"
+    },
+    {
+      "month": "1961-04-01 00:00:00",
+      "forecast_passengers": 498.67,
+      "method": "SARIMA-style seasonal drift fallback"
+    },
+    {
+      "month": "1961-05-01 00:00:00",
+      "forecast_passengers": 511.0,
+      "method": "SARIMA-style seasonal drift fallback"
+    },
+    {
+      "month": "1961-06-01 00:00:00",
+      "forecast_passengers": 572.67,
+      "method": "SARIMA-style seasonal drift fallback"
+    },
+    {
+      "month": "1961-07-01 00:00:00",
+      "forecast_passengers": 674.33,
+      "method": "SARIMA-style seasonal drift fallback"
+    },
+    {
+      "month": "1961-08-01 00:00:00",
+      "forecast_passengers": 652.33,
+      "method": "SARIMA-style seasonal drift fallback"
+    },
+    {
+      "month": "1961-09-01 00:00:00",
+      "forecast_passengers": 542.67,
+      "method": "SARIMA-style seasonal drift fallback"
+    },
+    {
+      "month": "1961-10-01 00:00:00",
+      "forecast_passengers": 499.0,
+      "method": "SARIMA-style seasonal drift fallback"
+    },
+    {
+      "month": "1961-11-01 00:00:00",
+      "forecast_passengers": 418.33,
+      "method": "SARIMA-style seasonal drift fallback"
+    },
+    {
+      "month": "1961-12-01 00:00:00",
+      "forecast_passengers": 464.0,
+      "method": "SARIMA-style seasonal drift fallback"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+Task 14: Time Series Analysis and Forecasting Report
+========================================================
+
+Dataset:
+AirPassengers monthly airline passenger data from 1949 to 1960.
+Total observations: 144
+
+Exploratory Findings:
+Starting passengers: 112
+Ending passengers: 432
+Total growth: 285.71%
+Lowest month: 1949-11
+Highest month: 1960-07
+
+Decomposition:
+The series has a clear upward trend and repeating yearly seasonality.
+Passenger counts usually rise during mid-year travel months and fall near year end.
+
+ADF-Style Stationarity Test on Original Series:
+{
+  "adf_t_statistic": -1.7480928476954314,
+  "reference_1_percent": -3.45,
+  "reference_5_percent": -2.87,
+  "reference_10_percent": -2.57,
+  "conclusion": "Non-stationary"
+}
+
+ADF-Style Stationarity Test after Seasonal Differencing:
+{
+  "adf_t_statistic": -4.424249018291036,
+  "reference_1_percent": -3.45,
+  "reference_5_percent": -2.87,
+  "reference_10_percent": -2.57,
+  "conclusion": "Stationary"
+}
+
+Forecasting Method:
+SARIMA-style seasonal drift fallback
+
+Next 12-Month Forecast:
+     month  forecast_passengers
+1961-01-01               451.00
+1961-02-01               421.00
+1961-03-01               440.00
+1961-04-01               498.67
+1961-05-01               511.00
+1961-06-01               572.67
+1961-07-01               674.33
+1961-08-01               652.33
+1961-09-01               542.67
+1961-10-01               499.00
+1961-11-01               418.33
+1961-12-01               464.00
+
+Final Outcome:
+The AirPassengers series is trend-driven and seasonal. After differencing, stationarity improves.
+A SARIMA/SARIMA-style approach is suitable because it handles both trend and yearly seasonality.
